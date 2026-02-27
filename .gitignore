@@ -1,0 +1,5 @@
+# Ignore actual env (contains secrets)
+.env
+
+# Keep example
+!.env.example

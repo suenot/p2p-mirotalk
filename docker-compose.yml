@@ -1,0 +1,10 @@
+services:
+  mirotalk:
+    image: mirotalk/p2p:latest
+    container_name: mirotalk
+    hostname: mirotalk
+    volumes:
+      - .env:/src/.env:ro
+    restart: unless-stopped
+    ports:
+      - '127.0.0.1:3000:3000'
